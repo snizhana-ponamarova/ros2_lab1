@@ -153,9 +153,3 @@ ros2 lifecycle get /controller_node
 | Ручні переходи життєвого циклу | Успішно |
 | Автоматична конфігурація та активація | Обидва вузли у стані `active [3]` |
 | Завершення життєвого циклу | Обидва вузли у стані `finalized [4]` |
-
-## Документація
-
-- [ROS 2 Lyrical — офіційна документація](https://docs.ros.org/en/lyrical/)
-- [Офіційні Docker-образи ROS](https://hub.docker.com/_/ros)
-- [ROS 2 — життєвий цикл керованих вузлів](https://design.ros2.org/articles/node_lifecycle.html)
